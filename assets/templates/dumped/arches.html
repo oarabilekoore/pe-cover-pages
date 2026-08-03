@@ -1,0 +1,95 @@
+<style>
+  .tpl-arch {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    display: block;
+    break-after: page;
+    page-break-after: always;
+    font-family: "Times New Roman", Times, serif;
+    color: #000;
+    text-transform: uppercase;
+    background: #fff;
+  }
+
+  .tpl-arch .t {
+    position: absolute;
+    top: 20mm;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 20pt;
+    font-weight: bold;
+  }
+
+  .tpl-arch .a {
+    position: absolute;
+    width: 55mm;
+    height: 100mm;
+    border: 2px solid #000;
+    border-top-left-radius: 27.5mm;
+    border-top-right-radius: 27.5mm;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .tpl-arch .a img {
+    width: 100%;
+    height: 85mm;
+    object-fit: cover;
+  }
+
+  .tpl-arch .lbl {
+    text-align: center;
+    font-weight: bold;
+    font-size: 11pt;
+    height: 15mm;
+    line-height: 15mm;
+    border-top: 2px solid #000;
+  }
+
+  .tpl-arch .a1 {
+    left: 15mm;
+    top: 60mm;
+  }
+
+  .tpl-arch .a2 {
+    left: 77.5mm;
+    top: 100mm;
+  }
+
+  .tpl-arch .a3 {
+    left: 140mm;
+    top: 60mm;
+  }
+
+  .tpl-arch .info {
+    position: absolute;
+    bottom: 35mm;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 12pt;
+    line-height: 1.6;
+  }
+</style>
+<div class="tpl-arch">
+  <div class="t">ANALYSING AND IMPROVING PERFORMANCE</div>
+  <div class="a a1"><img src="file://{{ student.img_sprints }}">
+    <div class="lbl">ATHLETICS</div>
+  </div>
+  <div class="a a2"><img src="file://{{ student.img_netball }}">
+    <div class="lbl">BALL</div>
+  </div>
+  <div class="a a3"><img src="file://{{ student.img_gymnastics }}">
+    <div class="lbl">GYMNASTICS</div>
+  </div>
+  <div class="info">
+    CANDIDATE: <b>{{ student.student_name }}</b><br>
+    CANDIDATE NUMBER: <b>{{ student.candidate_number }}</b><br>
+    {{ school }}<br>
+    CENTER NUMBER: 0070<br>
+    YEAR: {{ year }}
+  </div>
+</div>

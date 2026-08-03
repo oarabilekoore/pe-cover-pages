@@ -1,0 +1,157 @@
+<style>
+  .tpl-stripes {
+    position: relative;
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    display: block;
+    page-break-after: always;
+    break-after: page;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #111;
+    background: #fdfdfd;
+  }
+
+  .tpl-stripes .banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 32mm;
+    background: #111827;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 4px solid #3b82f6;
+  }
+
+  .tpl-stripes .banner h1 {
+    font-size: 18pt;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  .tpl-stripes .stripes-container {
+    position: absolute;
+    top: 42mm;
+    left: 15mm;
+    width: 180mm;
+    height: 165mm;
+  }
+
+  .tpl-stripes .stripe-col {
+    position: absolute;
+    top: 0;
+    width: 56mm;
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #e5e7eb;
+    background: #fff;
+  }
+
+  .tpl-stripes .stripe-col.c1 { left: 0mm; }
+  .tpl-stripes .stripe-col.c2 { left: 62mm; }
+  .tpl-stripes .stripe-col.c3 { left: 124mm; }
+
+  .tpl-stripes .stripe-col img {
+    width: 100%;
+    height: 135mm;
+    object-fit: cover;
+    display: block;
+  }
+
+  .tpl-stripes .stripe-col .tag {
+    height: 30mm;
+    background: #f9fafb;
+    border-top: 2px solid #111827;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 13pt;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .tpl-stripes .info-card {
+    position: absolute;
+    bottom: 18mm;
+    left: 15mm;
+    width: 180mm;
+    background: #ffffff;
+    border: 2px solid #111827;
+    border-radius: 8px;
+    padding: 6mm 10mm;
+    box-sizing: border-box;
+  }
+
+  .tpl-stripes .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11pt;
+  }
+
+  .tpl-stripes .info-table td {
+    padding: 4px 8px;
+    text-transform: uppercase;
+  }
+
+  .tpl-stripes .info-table td.label {
+    font-weight: 700;
+    color: #374151;
+    width: 35%;
+  }
+
+  .tpl-stripes .info-table td.value {
+    font-weight: 800;
+    color: #111827;
+  }
+</style>
+
+<div class="tpl-stripes">
+  <div class="banner">
+    <h1>Analysing & Improving Performance</h1>
+  </div>
+
+  <div class="stripes-container">
+    <div class="stripe-col c1">
+      <img src="file://{{ student.img_sprints }}" alt="Athletics">
+      <div class="tag">Athletics</div>
+    </div>
+    <div class="stripe-col c2">
+      <img src="file://{{ student.img_netball }}" alt="Ball Games">
+      <div class="tag">Ball Games</div>
+    </div>
+    <div class="stripe-col c3">
+      <img src="file://{{ student.img_gymnastics }}" alt="Gymnastics">
+      <div class="tag">Gymnastics</div>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <table class="info-table">
+      <tr>
+        <td class="label">Candidate Name:</td>
+        <td class="value"><b>{{ student.student_name }}</b></td>
+      </tr>
+      <tr>
+        <td class="label">Candidate Number:</td>
+        <td class="value">{{ student.candidate_number }}</td>
+      </tr>
+      <tr>
+        <td class="label">School:</td>
+        <td class="value">{{ school }}</td>
+      </tr>
+      <tr>
+        <td class="label">Center / Year:</td>
+        <td class="value">0070 &nbsp;|&nbsp; {{ year }}</td>
+      </tr>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+# Data directory
+assets/data/
+data/
+PE Student List - Students .csv
+
+# Python and environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated output & cache
+dist/
+All_Cover_Pages.pdf
+assets/.cache/
